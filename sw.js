@@ -1,7 +1,7 @@
 /* Service worker cache-first per uso offline.
    INCREMENTARE la versione ad ogni aggiornamento dei file, altrimenti il
    telefono continua a servire la versione vecchia. */
-var CACHE = "etio-v5";
+var CACHE = "etio-v6";
 var ASSETS = [
   ".",
   "index.html",
